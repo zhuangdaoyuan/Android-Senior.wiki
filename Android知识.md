@@ -1,0 +1,1 @@
+[Handler、自定义View、Java三大特性、分发机制、动画](https://www.toutiao.com/a6685120959315182091/?tt_from=weixin&utm_campaign=client_share&wxshare_count=1&timestamp=1556510703&app=news_article&utm_source=weixin&utm_medium=toutiao_ios&req_id=201904291205030100180601521679E61&group_id=6685120959315182091)
