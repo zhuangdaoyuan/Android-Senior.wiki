@@ -1,1 +1,1 @@
-[腾讯，阿里，百度Android高级岗；全方位性能调优技术体系详解](https://github.com/zhuangdaoyuan/Android-Senior/wiki/_new)
+[腾讯，阿里，百度Android高级岗；全方位性能调优技术体系详解](https://juejin.im/post/5cc5a356518825250762c6ce)
