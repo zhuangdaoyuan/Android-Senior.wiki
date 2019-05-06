@@ -1,1 +1,0 @@
-[今日头条适配方式](https://www.jianshu.com/p/1eeb0d8d1c86)
